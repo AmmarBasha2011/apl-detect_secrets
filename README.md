@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة detect_secrets للغة APL
 
 كشف الأسرار في الشيفرة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `detect_secrets`.
